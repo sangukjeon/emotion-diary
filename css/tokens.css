@@ -1,0 +1,42 @@
+/* 디자인 토큰 — 값은 DESIGN.md와 같아야 한다 (Dotci·Pelova와 같은 디자인 언어) */
+:root {
+  --bg: #f2f3f8;
+  --surface: #ffffff;
+  --surface-sub: #f7f8fb;
+  --line: #e5e8ef;
+  --text-strong: #141a24;
+  --text: #354153;
+  --text-2: #697383;
+  --text-3: #99a1b1;
+  --primary: #2b6bf3;
+  --primary-strong: #1e56d6;
+  --primary-weak: #ebf2ff;
+  --danger: #e5484d;
+  --danger-weak: #fdecec;
+  --success: #2f8a4e;
+  --dim: rgba(20, 26, 36, 0.44);
+
+  /* 감정: 연한 바탕 / 아이콘 / 글자 */
+  --joy-bg: #fff5d1;   --joy-icon: #d99a00;   --joy-text: #7a5600;
+  --sad-bg: #e5f2fd;   --sad-icon: #2d8cd6;   --sad-text: #17507e;
+  --anger-bg: #ffefe0; --anger-icon: #f07800; --anger-text: #8a4300;
+  --calm-bg: #eaf6df;  --calm-icon: #4c9a1a;  --calm-text: #2f6110;
+  --anx-bg: #f0edfd;   --anx-icon: #7c6be0;   --anx-text: #463a8f;
+
+  --font: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont,
+    "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-6: 24px; --sp-8: 32px;
+
+  --r-tag: 6px; --r-control: 14px; --r-card: 16px; --r-sheet: 24px; --r-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(20, 26, 36, 0.06);
+  --shadow-float: 0 4px 12px rgba(20, 26, 36, 0.16);
+  --shadow-sheet: 0 0 20px rgba(0, 0, 0, 0.18);
+
+  --bar-h: 52px;
+  --tab-h: 60px;
+  --btn-main-h: 56px;
+  --btn-sub-h: 48px;
+  --app-w: 480px;
+}
