@@ -2,6 +2,10 @@
 
 > 오늘의 마음을 한 줄로 남기면, **KNU 한국어 감성사전**이 기쁨·평온·슬픔·불안·분노 다섯 가지로 나눠 보여 주는 소셜 일기 웹앱
 
+🏆 **2026년도 상반기 SW중심대학 오픈소스 AI·SW활용 경진대회** 프로토타입 부문 **단정상(2등)** 수상 (우송대학교)
+
+**[목업 둘러보기 →](https://sangukjeon.github.io/emotion-diary/)** 서버 없이 예시 데이터로 모든 화면을 볼 수 있어요
+
 <p>
   <img src="docs/screenshots/home.png" width="200" alt="홈 화면">
   <img src="docs/screenshots/result.png" width="200" alt="감정 분석 결과">
