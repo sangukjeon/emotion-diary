@@ -43,6 +43,15 @@ img { display: block; max-width: 100%; }
 .logo { display: inline-flex; align-items: flex-end; gap: 2px; font-weight: 700; color: var(--text-strong); letter-spacing: -0.02em; }
 .logo-dot { width: 0.3em; height: 0.3em; border-radius: 50%; background: var(--primary); margin-bottom: 0.18em; }
 
+/* 둘러보기 띠 */
+.demo-bar {
+  display: flex; align-items: center; gap: 6px; justify-content: center;
+  padding: 6px var(--sp-4);
+  background: var(--primary-weak); color: var(--primary-strong);
+  font-size: 12px; line-height: 18px; font-weight: 600;
+}
+.demo-bar svg { width: 14px; height: 14px; flex: none; }
+
 /* 상단 바 */
 .topbar {
   position: sticky; top: 0; z-index: 10;

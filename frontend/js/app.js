@@ -140,7 +140,10 @@ function showApp() {
       class: "tab", "data-tab": t.id, "aria-current": t.id === state.tab ? "page" : null,
       onclick: () => go(t.id),
     }, icon(t.icon), t.label)));
-  mount(body, nav);
+  const demoBar = DEMO
+    ? el("div", { class: "demo-bar", role: "note" }, icon("info"), "둘러보기 모드 · 예시 데이터예요. 새로 고치면 처음으로 돌아가요")
+    : null;
+  mount(demoBar, body, nav);
   go(state.tab);
 }
 
