@@ -1,0 +1,21 @@
+# 비밀값 — 절대 올리지 않는다
+.env
+.env.*
+!.env.example
+frontend/js/config.js
+
+# 감성사전 (scripts/download_lexicon.py로 받음)
+backend/data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# 기타
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
